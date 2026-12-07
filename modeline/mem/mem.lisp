@@ -7,12 +7,14 @@
 ;;; MEM formatters for the mode-line
 ;;;
 ;;; Copyright 2009 Vitaly Mayatskikh
+;;; Copyright 2026 Benjamin Slade
 ;;;
 ;;; Maintainer:
 ;;;
 
 ;; Install formatters.
-(add-screen-mode-line-formatter #\M 'mem-modeline)
+;; (%R for 'ram' because StumpWM 26.11 registers %M for `fmt-all-minor-modes')
+(add-screen-mode-line-formatter #\R 'mem-modeline)
 
 ;; Defaults arguments for fmt-mem-usage-bar
 (defvar *mem-usage-bar-width* 10)
