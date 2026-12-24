@@ -57,6 +57,11 @@ You can define more tickers and parameterize as desired, see the [[Notes]]:
       :delay 60
       :decimals 3
       :gauge-width 9)
+  (ticker:define-ticker
+      :pair "NANOUSD"       ; Nano, ticker XNO (Kraken pair NANOUSD)
+      :symbol "XNO"
+      :threshold 0.0001
+      :decimals 4)
 #+end_src
 
 ** Notes
